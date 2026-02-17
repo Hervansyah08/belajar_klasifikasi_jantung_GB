@@ -1,0 +1,4 @@
+Algoritma Gradient Bosting
+visualisasi data : matplotlib, seaborn
+preprocessing :  OneHotEncoder
+Simpan model : joblib
